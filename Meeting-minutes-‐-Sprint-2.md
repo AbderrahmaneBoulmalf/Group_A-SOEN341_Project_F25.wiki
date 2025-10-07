@@ -13,7 +13,6 @@
 - amarsoul 
 - AbderrahmaneBoulmalf 
 
----
 
 ## Discussion
 1. Settled on NodeJS, TypeScript and MySQL database for the backend.
@@ -38,7 +37,6 @@
 **Absent:**  
 - RafaelL0311  
 
----
 
 #### Discussion
 1. Divided the tasks among team members for Sprint 2 to clarify responsibilities.  
@@ -61,7 +59,6 @@
 - amarsoul  
 - AbderrahmaneBoulmalf  
 
----
 
 #### Discussion
 1. Each member shared updates on their assigned parts.  
