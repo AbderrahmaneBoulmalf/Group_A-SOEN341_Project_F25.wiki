@@ -20,3 +20,51 @@
 2. Created the backend folder.
 3. Agreed on task separation for Sprint 2.
 4. Discussed on the choice of the new feature. 
+
+---
+
+**Date:** 03/10/2025  
+**Time:** 15:00 – 16:00  
+
+### Attendees
+- serafii  
+- aminedakli  
+- wiamekotbi  
+- marialagh  
+- Ziad  
+- amarsoul  
+- AbderrahmaneBoulmalf  
+
+**Absent:**  
+- RafaelL0311  
+
+---
+
+#### Discussion
+1. Divided the tasks among team members for Sprint 2 to clarify responsibilities.  
+2. Ensured everyone was aligned on the overall project direction.  
+3. Discussed expectations for each member’s contribution.  
+4. Reviewed current progress and confirmed next priorities.  
+
+---
+
+**Date:** 06/10/2025  
+**Time:** 16:15 – 17:00  
+
+### Attendees
+- serafii  
+- aminedakli  
+- RafaelL0311  
+- wiamekotbi  
+- marialagh  
+- Ziad  
+- amarsoul  
+- AbderrahmaneBoulmalf  
+
+---
+
+#### Discussion
+1. Each member shared updates on their assigned parts.  
+2. Addressed questions and challenges encountered.  
+3. Identified missing elements for the submission.  
+4. Planned the final coordination steps for Sprint 2 delivery. 
