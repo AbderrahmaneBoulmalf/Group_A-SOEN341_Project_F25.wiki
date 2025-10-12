@@ -70,7 +70,7 @@
 **Date:** 10/10/2025  
 **Time:** 15:00 – 15:30  
 
-## Attendees
+### Attendees
 - serafii  
 - AbderrahmaneBoulmalf  
 - wiamekotbi  
