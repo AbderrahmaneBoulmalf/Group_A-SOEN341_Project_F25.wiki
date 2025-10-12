@@ -25,7 +25,7 @@
 **Date:** 03/10/2025  
 **Time:** 15:00 – 16:00  
 
-### Attendees
+## Attendees
 - serafii  
 - aminedakli  
 - wiamekotbi  
@@ -38,7 +38,7 @@
 - RafaelL0311  
 
 
-#### Discussion
+## Discussion
 1. Divided the tasks among team members for Sprint 2 to clarify responsibilities.  
 2. Ensured everyone was aligned on the overall project direction.  
 3. Discussed expectations for each member’s contribution.  
@@ -49,7 +49,7 @@
 **Date:** 06/10/2025  
 **Time:** 16:15 – 17:00  
 
-### Attendees
+## Attendees
 - serafii  
 - aminedakli  
 - RafaelL0311  
@@ -60,7 +60,7 @@
 - AbderrahmaneBoulmalf  
 
 
-#### Discussion
+## Discussion
 1. Each member shared updates on their assigned parts.  
 2. Addressed questions and challenges encountered.  
 3. Identified missing elements for the submission.  
@@ -70,7 +70,7 @@
 **Date:** 10/10/2025  
 **Time:** 15:00 – 15:30  
 
-### Attendees
+## Attendees
 - serafii  
 - AbderrahmaneBoulmalf  
 - wiamekotbi  
