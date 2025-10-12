@@ -65,3 +65,30 @@
 2. Addressed questions and challenges encountered.  
 3. Identified missing elements for the submission.  
 4. Planned the final coordination steps for Sprint 2 delivery. 
+
+
+**Date:** 10/10/2025  
+**Time:** 15:00 – 15:30  
+
+## Attendees
+- serafii  
+- AbderrahmaneBoulmalf  
+- wiamekotbi  
+- marialagh  
+- Ziad  
+- amarsoul  
+
+**Absents:**  
+- aminedakli  
+- RafaelL0311  
+
+---
+
+## Discussion
+1. Reviewed the remaining tasks to complete before the Sprint 2 delivery deadline on Sunday october 10th.  
+2. Discussed the current progress and overall advancement of the project.  
+3. Agreed on the additional features to include in the website to improve functionality and user experience.  
+4. Assigned responsibilities to each team member to ensure all tasks are completed on time.  
+
+
+
