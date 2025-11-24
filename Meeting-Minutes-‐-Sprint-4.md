@@ -20,4 +20,4 @@
 
 1. Divided tasks and responsibilities
 2. Agreed on deadlines
-3.Smaller general discussions
+3. Smaller general discussions
